@@ -1,0 +1,794 @@
+{
+ "slug": "dolphin-xr",
+ "nome": "Dolphin.xr",
+ "base": "Dolphin",
+ "sufixo": ".xr",
+ "slogan": "Mirror it. Layer it. Step in.",
+ "slogan_par": {
+  "pt": "Espelhe. Sobreponha. Entre.",
+  "en": "Mirror it. Layer it. Step in."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f4ecd9"
+ },
+ "nivel": "Intermediário",
+ "fontes": {
+  "google": "family=Bowlby+One&family=Karla:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender gêmeos digitais, realidade virtual e aumentada com Three.js e WebXR.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de gêmeos digitais, realidade virtual e aumentada grátis em jogo: Three.js, WebXR e glTF · Dolphin.xr",
+   "en": "Free digital twin, VR and AR course as a game: Three.js, WebXR and glTF · Dolphin.xr"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender gêmeo digital (digital twin), realidade virtual e realidade aumentada na web: cena 3D com JavaScript, WebGL, Three.js, WebXR e glTF. Não precisa de óculos. Em desenho.",
+   "en": "Syllabus of a free game to learn digital twins, virtual reality and augmented reality on the web: 3D scenes with JavaScript, WebGL, Three.js, WebXR and glTF. No headset needed. In design."
+  },
+  "ensina": [
+   "gêmeo digital",
+   "digital twin",
+   "realidade virtual",
+   "realidade aumentada",
+   "realidade estendida (XR)",
+   "WebXR",
+   "WebGL",
+   "Three.js",
+   "glTF",
+   "computação gráfica 3D",
+   "JavaScript",
+   "séries temporais de sensores",
+   "calibração de modelos",
+   "simulação de cenários",
+   "acessibilidade em XR"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "Gêmeos digitais, RA e RV",
+   "en": "Digital twins, AR and VR"
+  },
+  "lead": {
+   "pt": "A Estação Espelho cuida de uma ilha e de uma cópia dela feita de dados. Com o golfinho Dolphin, você monta cenas 3D com Three.js, liga a cópia aos sensores e entra nela com WebXR, sem precisar de óculos.",
+   "en": "The Mirror Station looks after an island and a copy of it made of data. With Dolphin, you build 3D scenes with Three.js, connect the copy to the sensors and step into it with WebXR, no headset needed."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Dolphin.xr é um jogo para aprender gêmeos digitais, realidade aumentada e realidade virtual na web, com JavaScript, Three.js, glTF e WebXR. Você separa maquete, simulação e gêmeo digital, três coisas que costumam receber o mesmo nome.",
+   "en": "Dolphin.xr is a game to learn digital twins, augmented reality and virtual reality on the web, with JavaScript, Three.js, glTF and WebXR. You tell apart a mock-up, a simulation and a digital twin, three things that often share one name."
+  },
+  "publico": {
+   "pt": "Pessoas de desenvolvimento web, engenharia, arquitetura e design, e estudantes que ouvem falar de gêmeo digital e querem saber o que há dentro. Pede JavaScript básico.",
+   "en": "People in web development, engineering, architecture and design, and students who keep hearing about digital twins and want to know what is inside. It asks for basic JavaScript."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Infra, segurança e dispositivos. Combina com Silk.web, que ensina o JavaScript usado aqui, e com Firefly.ino, que mede o mundo físico com sensores.",
+   "en": "Suggested track: Infrastructure, security and devices. It pairs with Silk.web, which teaches the JavaScript used here, and with Firefly.ino, which measures the physical world with sensors."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "A ilha, em quatro camadas",
+   "en": "The island, in four layers"
+  },
+  "texto": {
+   "pt": "A cópia da ilha começa como desenho e ganha forma, dados, camadas e presença. Cada andar do mapa é um ato, e a rota vermelha liga os doze mundos.",
+   "en": "The copy of the island starts as a drawing and gains shape, data, layers and presence. Each level of the map is an act, and the red route links the twelve worlds."
+  },
+  "toque": {
+   "pt": "Toque num ponto da ilha",
+   "en": "Tap a spot on the island"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Perguntar",
+    "en": "Ask"
+   },
+   "desc": {
+    "pt": "O que a cópia precisa responder.",
+    "en": "What the copy needs to answer."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Montar",
+    "en": "Build"
+   },
+   "desc": {
+    "pt": "Uma parte pequena da cena ou da ligação.",
+    "en": "One small part of the scene or the data link."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "O que o sensor deveria mostrar.",
+    "en": "What the sensor should show."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Comparar",
+    "en": "Compare"
+   },
+   "desc": {
+    "pt": "Medir a diferença e procurar a causa.",
+    "en": "Measure the difference and look for the cause."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Decidir",
+    "en": "Decide"
+   },
+   "desc": {
+    "pt": "E avisar com o grau de certeza que você tem.",
+    "en": "And report it with the certainty you have."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "O reservatório que discordava da cópia",
+   "en": "The tank that disagreed with its copy"
+  },
+  "cena": {
+   "pt": "O reservatório tem 2 m² de base. Uma bomba envia 6 litros por minuto durante 50 minutos. A cópia prevê uma subida; o sensor mostra outra.",
+   "en": "The tank has a base of 2 m². A pump sends in 6 liters per minute for 50 minutes. The copy predicts one rise; the sensor shows another."
+  },
+  "acao": {
+   "pt": "Você refaz a previsão, calcula quanta água falta, resiste à conclusão pronta e escolhe o teste que separa as hipóteses.",
+   "en": "You redo the prediction, work out how much water is missing, resist the ready-made conclusion and choose the test that separates the hypotheses."
+  },
+  "criterio": {
+   "pt": "A diferença foi medida, pelo menos duas hipóteses foram testadas e o aviso não afirma mais do que os dados mostram.",
+   "en": "The difference was measured, at least two hypotheses were tested and the report claims no more than the data shows."
+  },
+  "transferencia": {
+   "pt": "E se, em outra bomba, a diferença aparecer e sumir todo dia no mesmo horário? A água não falta: o relógio do sensor está uma hora atrasado. Ajustar o modelo esconderia o erro.",
+   "en": "What if, on another pump, the difference shows up and disappears every day at the same time? No water is missing: the sensor’s clock is one hour slow. Adjusting the model would hide the error."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem trabalha na Estação Espelho",
+  "en": "Who works at the Mirror Station"
+ },
+ "personagens": [
+  {
+   "nome": "Dolphin",
+   "arte": "p-dolphin",
+   "cor": "#a8221a",
+   "papel": {
+    "pt": "Guia · golfinho-rotador",
+    "en": "Guide · spinner dolphin"
+   },
+   "desc": {
+    "pt": "Vive entre a água e o ar e gira ao saltar. Sempre pergunta: isto está no mundo ou na cópia?",
+    "en": "Lives between water and air and spins when leaping. Always asks: is this in the world or in the copy?"
+   }
+  },
+  {
+   "nome": "Capitã Fragata",
+   "arte": "p-fragata",
+   "cor": "#a8221a",
+   "papel": {
+    "pt": "Vista do alto · fragata",
+    "en": "View from above · frigatebird"
+   },
+   "desc": {
+    "pt": "Enxerga a ilha inteira lá de cima. Pede o panorama e desconfia de painel bonito.",
+    "en": "Sees the whole island from up there. She asks for the big picture and distrusts a pretty dashboard."
+   }
+  },
+  {
+   "nome": "Mero",
+   "arte": "p-mero",
+   "cor": "#a8221a",
+   "papel": {
+    "pt": "Cuida das bombas · mero",
+    "en": "Keeps the pumps · goliath grouper"
+   },
+   "desc": {
+    "pt": "É enorme, calmo e conhece o barulho de cada bomba. Às vezes sabe mais que o modelo.",
+    "en": "Huge, calm and familiar with the sound of every pump. Sometimes he knows more than the model."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "O duplo da ilha",
+   "en": "The island’s double"
+  },
+  "texto": {
+   "pt": "Você escolhe um lugar pequeno, como um reservatório, uma estufa ou uma sala, e cria a cena 3D, a ligação com uma série de dados, a comparação, um cenário e uma camada de realidade aumentada ou virtual para uma pessoa específica. O projeto tem uma versão plana equivalente e uma nota sobre o que a cópia não sabe. Sai como página simples, com a cena em formato aberto.",
+   "en": "You pick a small place, such as a tank, a greenhouse or a room, and create the 3D scene, the link to a data series, the comparison, one scenario and an augmented or virtual reality layer for a specific person. The project has an equivalent flat version and a note on what the copy doesn’t know. It is exported as a simple page, with the scene in an open format."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Cena 3D",
+    "en": "3D scene"
+   },
+   "ev": {
+    "pt": "Coordenadas certas e desempenho leve.",
+    "en": "Correct coordinates and lightweight performance."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Dados",
+    "en": "Data"
+   },
+   "ev": {
+    "pt": "Ligação, comparação e incerteza.",
+    "en": "Link, comparison and uncertainty."
+   },
+   "peso": 35
+  },
+  {
+   "nome": {
+    "pt": "Uso",
+    "en": "Use"
+   },
+   "ev": {
+    "pt": "Útil, confortável e possível sem óculos.",
+    "en": "Useful, comfortable and possible without a headset."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Limites",
+    "en": "Limits"
+   },
+   "ev": {
+    "pt": "Privacidade e o que a cópia não sabe.",
+    "en": "Privacy and what the copy doesn’t know."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "A informação está na diferença",
+  "en": "The information is in the difference"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "Ninguém precisa de óculos",
+    "en": "No headset needed"
+   },
+   "d": {
+    "pt": "Um aparelho simulado faz tudo na tela. Com aparelho compatível, abrir em RA ou RV é opcional.",
+    "en": "A simulated device does everything on screen. With a compatible device, opening in AR or VR is optional."
+   }
+  },
+  {
+   "t": {
+    "pt": "Plano é o padrão",
+    "en": "Flat is the default"
+   },
+   "d": {
+    "pt": "O efeito 3D de duas cores começa desligado, e toda cena tem versão plana equivalente.",
+    "en": "The two-color 3D effect starts switched off, and every scene has an equivalent flat version."
+   }
+  },
+  {
+   "t": {
+    "pt": "A câmera só anda se você mandar",
+    "en": "The camera moves only when you say so"
+   },
+   "d": {
+    "pt": "Movimento sem comando causa enjoo. Aqui ele não existe.",
+    "en": "Movement you didn’t ask for causes motion sickness. There is none here."
+   }
+  },
+  {
+   "t": {
+    "pt": "Simulação tem etiqueta",
+    "en": "Simulations are labeled"
+   },
+   "d": {
+    "pt": "Os dados da ilha são simulados, e o jogo avisa isso sempre.",
+    "en": "The island’s data is simulated, and the game always says so."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "silk-web",
+  "nome": "Silk.web",
+  "texto": {
+   "pt": "O Silk.web já está no ar e é gratuito: aprenda HTML, CSS e JavaScript, a base deste curso.",
+   "en": "Silk.web is already live and free: learn HTML, CSS and JavaScript, the foundation of this course."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "Projeto independente, sem ligação com o emulador nem com o gerenciador de arquivos de mesmo nome. Golfinhos-rotadores vivem em Fernando de Noronha: observe de longe e nunca os persiga de barco.",
+  "en": "An independent project, unrelated to the emulator or the file manager of the same name. Spinner dolphins live around Fernando de Noronha: watch from a distance and never chase them by boat."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Forma",
+    "en": "Shape"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Reflexo",
+    "en": "Reflection"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Camada",
+    "en": "Layer"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Mergulho",
+    "en": "Dive"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Two Inks",
+   "nome_pt": "Duas tintas",
+   "ato": 1,
+   "comp": {
+    "pt": "Realidade virtual, aumentada e mista; profundidade, estéreo e paralaxe; o que cada aparelho oferece",
+    "en": "Virtual, augmented and mixed reality; depth, stereo and parallax; what each device offers"
+   },
+   "missao": {
+    "pt": "Descobrir por que a figura salta do papel.",
+    "en": "Find out why the picture jumps off the page."
+   },
+   "sabe": {
+    "pt": "Usar os termos certos em situações novas.",
+    "en": "Use the right terms in new situations."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Shapes",
+   "nome_pt": "Formas",
+   "ato": 1,
+   "comp": {
+    "pt": "Three.js: cena, câmera, luz, malha e material; posição, rotação, escala e hierarquia",
+    "en": "Three.js: scene, camera, light, mesh and material; position, rotation, scale and hierarchy"
+   },
+   "missao": {
+    "pt": "Montar o farol e fazer a lanterna girar no eixo certo.",
+    "en": "Build the lighthouse and make the lamp turn on the right axis."
+   },
+   "sabe": {
+    "pt": "Aplicar as transformações na ordem correta.",
+    "en": "Apply transformations in the correct order."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Chart",
+   "nome_pt": "Carta náutica",
+   "ato": 1,
+   "comp": {
+    "pt": "Coordenadas, unidades, georreferência simples, glTF, nível de detalhe e desempenho",
+    "en": "Coordinates, units, simple georeferencing, glTF, level of detail and performance"
+   },
+   "missao": {
+    "pt": "Importar a bomba que veio cem vezes maior.",
+    "en": "Import the pump that came in a hundred times too big."
+   },
+   "sabe": {
+    "pt": "Corrigir escala e orientação na origem e manter a cena leve.",
+    "en": "Fix scale and orientation at the source and keep the scene light."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Mirror",
+   "nome_pt": "Espelho",
+   "ato": 2,
+   "comp": {
+    "pt": "Maquete, sombra digital e gêmeo digital; o ciclo entre objeto, dado, modelo e decisão",
+    "en": "Mock-up, digital shadow and digital twin; the cycle between object, data, model and decision"
+   },
+   "missao": {
+    "pt": "Dizer quais cópias da ilha são gêmeos de fato.",
+    "en": "Say which copies of the island are really twins."
+   },
+   "sabe": {
+    "pt": "Classificar pela ligação com os dados, e não pela aparência.",
+    "en": "Classify by the link to the data, not by looks."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Pulse",
+   "nome_pt": "Pulso",
+   "ato": 2,
+   "comp": {
+    "pt": "Séries com horário, unidade, frequência, atraso, lacuna e sensor defeituoso",
+    "en": "Series with time, unit, frequency, delay, gaps and faulty sensors"
+   },
+   "missao": {
+    "pt": "Ligar o reservatório às leituras.",
+    "en": "Connect the tank to the readings."
+   },
+   "sabe": {
+    "pt": "Deixar visível na cópia o dado velho ou ausente.",
+    "en": "Make old or missing data visible in the copy."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Drift",
+   "nome_pt": "Desvio",
+   "ato": 2,
+   "comp": {
+    "pt": "Previsto e medido, erro, calibração, limiar e alarme falso",
+    "en": "Predicted and measured, error, calibration, thresholds and false alarms"
+   },
+   "missao": {
+    "pt": "Encontrar para onde vai a água que falta.",
+    "en": "Find where the missing water goes."
+   },
+   "sabe": {
+    "pt": "Medir a diferença e separar as hipóteses.",
+    "en": "Measure the difference and separate the hypotheses."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "What If",
+   "nome_pt": "E se?",
+   "ato": 2,
+   "comp": {
+    "pt": "Cenários, simulação, sensibilidade, incerteza e limite do modelo",
+    "en": "Scenarios, simulation, sensitivity, uncertainty and the limits of the model"
+   },
+   "missao": {
+    "pt": "Testar o verão sem gastar uma gota.",
+    "en": "Test the summer without spending a drop."
+   },
+   "sabe": {
+    "pt": "Dar o resultado em faixa, com as premissas à vista.",
+    "en": "Give the result as a range, with the assumptions in view."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Overlay",
+   "nome_pt": "Camada",
+   "ato": 3,
+   "comp": {
+    "pt": "Realidade aumentada com WebXR: planos, âncoras, oclusão, iluminação e legibilidade",
+    "en": "Augmented reality with WebXR: planes, anchors, occlusion, lighting and legibility"
+   },
+   "missao": {
+    "pt": "Mostrar a Mero onde está a válvula.",
+    "en": "Show Mero where the valve is."
+   },
+   "sabe": {
+    "pt": "Manter a camada estável e sem cobrir o perigo.",
+    "en": "Keep the layer steady without covering the hazard."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Reach",
+   "nome_pt": "Alcance",
+   "ato": 3,
+   "comp": {
+    "pt": "Interação no espaço: olhar, apontar, mãos, distância, tamanho e texto",
+    "en": "Interaction in space: gaze, pointing, hands, distance, size and text"
+   },
+   "missao": {
+    "pt": "Refazer um menu que cansa o braço.",
+    "en": "Redo a menu that tires the arm."
+   },
+   "sabe": {
+    "pt": "Permitir a mesma tarefa por mais de um jeito de entrada.",
+    "en": "Allow the same task through more than one kind of input."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Dive",
+   "nome_pt": "Mergulho",
+   "ato": 4,
+   "comp": {
+    "pt": "Realidade virtual: presença, locomoção, quadros por segundo, desconforto e limites do espaço",
+    "en": "Virtual reality: presence, locomotion, frames per second, discomfort and the limits of the room"
+   },
+   "missao": {
+    "pt": "Levar um visitante ao fundo da baía sem enjoo.",
+    "en": "Take a visitor to the bottom of the bay without motion sickness."
+   },
+   "sabe": {
+    "pt": "Garantir movimento confortável e saída sempre à mão.",
+    "en": "Provide comfortable movement and an exit always at hand."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Watchers",
+   "nome_pt": "Vigias",
+   "ato": 4,
+   "comp": {
+    "pt": "Dados do ambiente, imagem de terceiros, segurança do gêmeo, acesso remoto e inclusão",
+    "en": "Environment data, images of other people, twin security, remote access and inclusion"
+   },
+   "missao": {
+    "pt": "Decidir o que a estação pode gravar no museu.",
+    "en": "Decide what the station may record in the museum."
+   },
+   "sabe": {
+    "pt": "Coletar o mínimo e oferecer um caminho igual sem imersão.",
+    "en": "Collect the minimum and offer an equal path without immersion."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Island Twin",
+   "nome_pt": "Gêmea da ilha",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: um gêmeo digital com camada de uso",
+    "en": "Final project: a digital twin with a layer people use"
+   },
+   "missao": {
+    "pt": "Entregar a cópia de um lugar e uma decisão apoiada nela.",
+    "en": "Deliver the copy of a place and a decision based on it."
+   },
+   "sabe": {
+    "pt": "Apresentar diferença medida, incerteza e acesso sem óculos.",
+    "en": "Present the measured difference, the uncertainty and access without a headset."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "A bomba mandou 6 litros por minuto durante 50 minutos: 300 litros, ou 0,30 m³. A base do reservatório tem 2 m².",
+     "en": "The pump sent 6 liters per minute for 50 minutes: 300 liters, or 0.30 m³. The base of the tank is 2 m²."
+    },
+    "situacao_fim": {
+     "pt": "0,30 m³ ÷ 2 m² = 0,15 m. A cópia prevê que a água suba 15 centímetros.",
+     "en": "0.30 m³ ÷ 2 m² = 0.15 m. The copy predicts the water will rise 15 centimeters."
+    },
+    "pergunta": {
+     "pt": "Quanto o nível da água deveria subir?",
+     "en": "How much should the water level rise?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "1,5 cm",
+       "en": "1.5 cm"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Confira a vírgula: 0,30 ÷ 2 dá 0,15 metro.",
+       "en": "Check the decimal point: 0.30 ÷ 2 is 0.15 meters."
+      }
+     },
+     {
+      "texto": {
+       "pt": "15 cm",
+       "en": "15 cm"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso: volume dividido pela área da base.",
+       "en": "That’s it: volume divided by the area of the base."
+      }
+     },
+     {
+      "texto": {
+       "pt": "30 cm",
+       "en": "30 cm"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Seria assim com 1 m² de base. Esta tem o dobro, e a água se espalha.",
+       "en": "That would be true for a 1 m² base. This one is twice as big, so the water spreads out."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "O sensor diz que a água subiu só 11 cm. Em 2 m² de base, isso é 0,22 m³, ou 220 litros.",
+     "en": "The sensor says the water rose only 11 cm. Over a 2 m² base, that is 0.22 m³, or 220 liters."
+    },
+    "situacao_fim": {
+     "pt": "Faltam 80 litros. Pode ser vazamento, bomba fraca, sensor desregulado, consumo não anotado ou leituras de horários diferentes.",
+     "en": "80 liters are missing. It could be a leak, a weak pump, a badly calibrated sensor, unrecorded use or readings taken at different times."
+    },
+    "pergunta": {
+     "pt": "O que já dá para afirmar?",
+     "en": "What can you already say for sure?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Há um vazamento no reservatório",
+       "en": "There is a leak in the tank"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "É uma possibilidade entre várias. O que mais explicaria 80 litros a menos?",
+       "en": "It is one possibility among several. What else would explain 80 missing liters?"
+      }
+     },
+     {
+      "texto": {
+       "pt": "O sensor está com defeito",
+       "en": "The sensor is faulty"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Pode ser, mas nada aqui prova isso. Um número estranho não condena o sensor.",
+       "en": "It may be, but nothing here proves it. One odd number doesn’t condemn the sensor."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Cópia e sensor diferem em 80 litros",
+       "en": "The copy and the sensor differ by 80 liters"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. A diferença está medida; a causa ainda não.",
+       "en": "That’s it. The difference is measured; the cause is not, yet."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "Mero quer saber o que fazer. Você pode testar na estação antes de mandar o aviso.",
+     "en": "Mero wants to know what to do. You can run a test at the station before sending the report."
+    },
+    "situacao_fim": {
+     "pt": "Com a bomba desligada, o nível caiu 4 cm: 80 litros saíram mesmo sem ela. A hipótese da bomba fraca perde força. Falta conferir o sensor com uma régua.",
+     "en": "With the pump off, the level dropped 4 cm: 80 liters went out even without it. The weak pump hypothesis loses strength. The sensor still needs checking with a ruler."
+    },
+    "pergunta": {
+     "pt": "Qual é o próximo passo que mais ajuda?",
+     "en": "Which next step helps the most?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Desligar a bomba e observar 50 minutos",
+       "en": "Turn the pump off and watch for 50 minutes"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Se o nível cair, sai água mesmo sem a bomba.",
+       "en": "That’s it. If the level drops, water is going out even without the pump."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mudar a cópia para prever 11 cm",
+       "en": "Change the copy to predict 11 cm"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Os números combinariam, e a água continuaria sumindo sem ninguém notar.",
+       "en": "The numbers would match, and the water would keep vanishing unnoticed."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Avisar que o reservatório está furado",
+       "en": "Report that the tank has a hole"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "O aviso diria mais do que os dados mostram. Teste antes.",
+       "en": "The report would say more than the data shows. Test first."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-mero",
+  "aviso": {
+   "pt": "Casa de bombas do Mero",
+   "en": "Mero’s pump house"
+  },
+  "convite": {
+   "pt": "A cópia diz uma coisa, e o sensor, outra. Meça a diferença e escolha o teste certo.",
+   "en": "The copy says one thing and the sensor says another. Measure the difference and choose the right test."
+  },
+  "comeco": {
+   "pt": "Isto está no mundo ou na cópia?",
+   "en": "Is this in the world or in the copy?"
+  },
+  "certo": {
+   "pt": "Isso! Olhe o reservatório.",
+   "en": "Yes! Look at the tank."
+  },
+  "acabou": {
+   "pt": "Pronto: agora o aviso diz só o que se sabe.",
+   "en": "Done: now the report says only what is known."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Diferença investigada",
+    "en": "Difference investigated"
+   },
+   "texto": {
+    "pt": "Você previu, mediu e testou antes de concluir. No jogo, você ainda escreve o aviso para Mero, com o que se sabe e o que falta saber.",
+    "en": "You predicted, measured and tested before concluding. In the game, you also write the report for Mero, with what is known and what is still missing."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 6, da primeira cena 3D à comparação entre a cópia e os sensores.",
+   "en": "The first slice brings worlds 1 to 6, from the first 3D scene to comparing the copy with the sensors."
+  },
+  "mundos": [
+   "Two Inks",
+   "Shapes",
+   "Chart",
+   "Mirror",
+   "Pulse",
+   "Drift"
+  ]
+ }
+}

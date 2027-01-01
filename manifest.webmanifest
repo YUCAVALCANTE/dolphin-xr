@@ -1,0 +1,16 @@
+{
+  "name": "Dolphin.xr · Code Fauna",
+  "short_name": "Dolphin.xr",
+  "start_url": "/dolphin-xr/",
+  "scope": "/dolphin-xr/",
+  "display": "standalone",
+  "background_color": "#f4ecd9",
+  "theme_color": "#f4ecd9",
+  "icons": [
+    {
+      "src": "img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

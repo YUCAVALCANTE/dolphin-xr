@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de gêmeos digitais, realidade virtual e aumentada grátis em jogo: Three.js, WebXR e glTF · Dolphin.xr</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender gêmeo digital (digital twin), realidade virtual e realidade aumentada na web: cena 3D com JavaScript, WebGL, Three.js, WebXR e glTF. Não precisa de óculos. Em desenho.">
+<meta name="theme-color" content="#f4ecd9">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/dolphin-xr/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/dolphin-xr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de gêmeos digitais, realidade virtual e aumentada grátis em jogo: Three.js, WebXR e glTF · Dolphin.xr">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender gêmeo digital (digital twin), realidade virtual e realidade aumentada na web: cena 3D com JavaScript, WebGL, Three.js, WebXR e glTF. Não precisa de óculos. Em desenho.">
+<meta property="og:url" content="https://yucavalcante.com/dolphin-xr/">
+<meta property="og:image" content="https://yucavalcante.com/dolphin-xr/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de gêmeos digitais, realidade virtual e aumentada grátis em jogo: Three.js, WebXR e glTF · Dolphin.xr",
+ "description": "Ementa de um jogo grátis para aprender gêmeo digital (digital twin), realidade virtual e realidade aumentada na web: cena 3D com JavaScript, WebGL, Three.js, WebXR e glTF. Não precisa de óculos. Em desenho.",
+ "url": "https://yucavalcante.com/dolphin-xr/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Intermediário",
+ "teaches": [
+  "gêmeo digital",
+  "digital twin",
+  "realidade virtual",
+  "realidade aumentada",
+  "realidade estendida (XR)",
+  "WebXR",
+  "WebGL",
+  "Three.js",
+  "glTF",
+  "computação gráfica 3D",
+  "JavaScript",
+  "séries temporais de sensores",
+  "calibração de modelos",
+  "simulação de cenários",
+  "acessibilidade em XR"
+ ],
+ "image": "https://yucavalcante.com/dolphin-xr/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Duas tintas",
+   "description": "Realidade virtual, aumentada e mista; profundidade, estéreo e paralaxe; o que cada aparelho oferece"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Formas",
+   "description": "Three.js: cena, câmera, luz, malha e material; posição, rotação, escala e hierarquia"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Carta náutica",
+   "description": "Coordenadas, unidades, georreferência simples, glTF, nível de detalhe e desempenho"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Espelho",
+   "description": "Maquete, sombra digital e gêmeo digital; o ciclo entre objeto, dado, modelo e decisão"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Pulso",
+   "description": "Séries com horário, unidade, frequência, atraso, lacuna e sensor defeituoso"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Desvio",
+   "description": "Previsto e medido, erro, calibração, limiar e alarme falso"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: E se?",
+   "description": "Cenários, simulação, sensibilidade, incerteza e limite do modelo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Camada",
+   "description": "Realidade aumentada com WebXR: planos, âncoras, oclusão, iluminação e legibilidade"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Alcance",
+   "description": "Interação no espaço: olhar, apontar, mãos, distância, tamanho e texto"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Mergulho",
+   "description": "Realidade virtual: presença, locomoção, quadros por segundo, desconforto e limites do espaço"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Vigias",
+   "description": "Dados do ambiente, imagem de terceiros, segurança do gêmeo, acesso remoto e inclusão"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Gêmea da ilha",
+   "description": "Projeto final: um gêmeo digital com camada de uso"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de gêmeos digitais, realidade virtual e aumentada grátis em jogo: Three.js, WebXR e glTF · Dolphin.xr" data-titulo-en="Free digital twin, VR and AR course as a game: Three.js, WebXR and glTF · Dolphin.xr" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Dolphin<b>.xr</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#jogar"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:740/810;--cel-l:194.59%;--cel-x:-93.24%;--cel-y:-4.94%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t" data-pt="Impressão em duas tintas: o golfinho Dolphin salta diante de uma ilha com farol, bomba e reservatório; abaixo da linha da água aparece a cópia da ilha, só em azul, feita de malha" data-en="Two-ink print: the dolphin Dolphin leaps in front of an island with a lighthouse, a pump and a water tank; below the waterline is the copy of the island, in blue only, made of mesh">Impressão em duas tintas: o golfinho Dolphin salta diante de uma ilha com farol, bomba e reservatório; abaixo da linha da água aparece a cópia da ilha, só em azul, feita de malha</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="Gêmeos digitais, RA e RV" data-en="Digital twins, AR and VR">Gêmeos digitais, RA e RV</span></p>
+        <h1 id="titulo" style="--letras:10">Dolphin<span>.xr</span></h1>
+        <p class="slogan" data-pt="Espelhe. Sobreponha. Entre." data-en="Mirror it. Layer it. Step in.">Espelhe. Sobreponha. Entre.</p>
+        <p class="lead" data-pt="A Estação Espelho cuida de uma ilha e de uma cópia dela feita de dados. Com o golfinho Dolphin, você monta cenas 3D com Three.js, liga a cópia aos sensores e entra nela com WebXR, sem precisar de óculos." data-en="The Mirror Station looks after an island and a copy of it made of data. With Dolphin, you build 3D scenes with Three.js, connect the copy to the sensors and step into it with WebXR, no headset needed.">A Estação Espelho cuida de uma ilha e de uma cópia dela feita de dados. Com o golfinho Dolphin, você monta cenas 3D com Three.js, liga a cópia aos sensores e entra nela com WebXR, sem precisar de óculos.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="#jogar"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>12</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Dolphin.xr é um jogo para aprender gêmeos digitais, realidade aumentada e realidade virtual na web, com JavaScript, Three.js, glTF e WebXR. Você separa maquete, simulação e gêmeo digital, três coisas que costumam receber o mesmo nome." data-en="Dolphin.xr is a game to learn digital twins, augmented reality and virtual reality on the web, with JavaScript, Three.js, glTF and WebXR. You tell apart a mock-up, a simulation and a digital twin, three things that often share one name.">Dolphin.xr é um jogo para aprender gêmeos digitais, realidade aumentada e realidade virtual na web, com JavaScript, Three.js, glTF e WebXR. Você separa maquete, simulação e gêmeo digital, três coisas que costumam receber o mesmo nome.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Pessoas de desenvolvimento web, engenharia, arquitetura e design, e estudantes que ouvem falar de gêmeo digital e querem saber o que há dentro. Pede JavaScript básico." data-en="People in web development, engineering, architecture and design, and students who keep hearing about digital twins and want to know what is inside. It asks for basic JavaScript.">Pessoas de desenvolvimento web, engenharia, arquitetura e design, e estudantes que ouvem falar de gêmeo digital e querem saber o que há dentro. Pede JavaScript básico.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Infra, segurança e dispositivos. Combina com Silk.web, que ensina o JavaScript usado aqui, e com Firefly.ino, que mede o mundo físico com sensores." data-en="Suggested track: Infrastructure, security and devices. It pairs with Silk.web, which teaches the JavaScript used here, and with Firefly.ino, which measures the physical world with sensors.">Trilha sugerida: Infra, segurança e dispositivos. Combina com Silk.web, que ensina o JavaScript usado aqui, e com Firefly.ino, que mede o mundo físico com sensores.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="A ilha, em quatro camadas" data-en="The island, in four layers">A ilha, em quatro camadas</span></h2>
+      <p class="intro" data-pt="A cópia da ilha começa como desenho e ganha forma, dados, camadas e presença. Cada andar do mapa é um ato, e a rota vermelha liga os doze mundos." data-en="The copy of the island starts as a drawing and gains shape, data, layers and presence. Each level of the map is an act, and the red route links the twelve worlds.">A cópia da ilha começa como desenho e ganha forma, dados, camadas e presença. Cada andar do mapa é um ato, e a rota vermelha liga os doze mundos.</p>
+      <p class="intro dica" data-pt="São 12 mundos em 4 atos. Toque num ponto da ilha para ver a missão e o que você sai sabendo." data-en="12 worlds in 4 acts. Tap a spot on the island to see its mission and what you’ll be able to do.">São 12 mundos em 4 atos. Toque num ponto da ilha para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/1246;--ar-cel:390/1630">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 1246" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="1246" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1630" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1630" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 1246" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:18.88%;--y:4.98%;--cx:50.00%;--cy:3.19%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Forma" data-en="Shape">Forma</span></li><li class="ato-rot" style="--x:85.61%;--y:29.05%;--cx:50.00%;--cy:30.80%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Reflexo" data-en="Reflection">Reflexo</span></li><li class="ato-rot" style="--x:29.68%;--y:53.13%;--cx:50.00%;--cy:58.40%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Camada" data-en="Layer">Camada</span></li><li class="ato-rot" style="--x:81.12%;--y:77.21%;--cx:50.00%;--cy:75.58%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Mergulho" data-en="Dive">Mergulho</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:18.88%;--y:16.85%;--i:0;--cx:27.18%;--cy:9.45%">
+            <p class="no-ato"><span data-pt="Ato 1 · Forma" data-en="Act 1 · Shape">Ato 1 · Forma</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Duas tintas" data-en="Two Inks">Duas tintas</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:50.00%;--y:16.85%;--i:1;--cx:72.82%;--cy:9.45%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Formas" data-en="Shapes">Formas</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:81.12%;--y:16.85%;--i:2;--cx:50.00%;--cy:19.88%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Carta náutica" data-en="Chart">Carta náutica</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:85.61%;--y:40.93%;--i:3;--cx:27.18%;--cy:37.06%">
+            <p class="no-ato"><span data-pt="Ato 2 · Reflexo" data-en="Act 2 · Reflection">Ato 2 · Reflexo</span></p>
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Espelho" data-en="Mirror">Espelho</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:61.87%;--y:40.93%;--i:4;--cx:72.82%;--cy:37.06%">
+            
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Pulso" data-en="Pulse">Pulso</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:38.13%;--y:40.93%;--i:5;--cx:72.82%;--cy:47.48%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Desvio" data-en="Drift">Desvio</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:14.39%;--y:40.93%;--i:6;--cx:27.18%;--cy:47.48%">
+            
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="E se?" data-en="What If">E se?</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:29.68%;--y:65.01%;--i:7;--cx:27.18%;--cy:64.66%">
+            <p class="no-ato"><span data-pt="Ato 3 · Camada" data-en="Act 3 · Layer">Ato 3 · Camada</span></p>
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Camada" data-en="Overlay">Camada</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:70.32%;--y:65.01%;--i:8;--cx:72.82%;--cy:64.66%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Alcance" data-en="Reach">Alcance</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:81.12%;--y:89.09%;--i:9;--cx:72.82%;--cy:81.84%">
+            <p class="no-ato"><span data-pt="Ato 4 · Mergulho" data-en="Act 4 · Dive">Ato 4 · Mergulho</span></p>
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Mergulho" data-en="Dive">Mergulho</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:50.00%;--y:89.09%;--i:10;--cx:27.18%;--cy:81.84%">
+            
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Vigias" data-en="Watchers">Vigias</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:18.88%;--y:89.09%;--i:11;--cx:50.00%;--cy:92.27%">
+            
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Gêmea da ilha" data-en="Island Twin">Gêmea da ilha</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="600" height="330" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 12</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Forma" data-en="Act 1 · Shape">Ato 1 · Forma</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Duas tintas" data-en="Two Inks">Duas tintas</span></h3>
+            <p class="m-comp" data-pt="Realidade virtual, aumentada e mista; profundidade, estéreo e paralaxe; o que cada aparelho oferece" data-en="Virtual, augmented and mixed reality; depth, stereo and parallax; what each device offers">Realidade virtual, aumentada e mista; profundidade, estéreo e paralaxe; o que cada aparelho oferece</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que a figura salta do papel." data-en="Find out why the picture jumps off the page.">Descobrir por que a figura salta do papel.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Usar os termos certos em situações novas." data-en="Use the right terms in new situations.">Usar os termos certos em situações novas.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Forma" data-en="Act 1 · Shape">Ato 1 · Forma</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Formas" data-en="Shapes">Formas</span></h3>
+            <p class="m-comp" data-pt="Three.js: cena, câmera, luz, malha e material; posição, rotação, escala e hierarquia" data-en="Three.js: scene, camera, light, mesh and material; position, rotation, scale and hierarchy">Three.js: cena, câmera, luz, malha e material; posição, rotação, escala e hierarquia</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Montar o farol e fazer a lanterna girar no eixo certo." data-en="Build the lighthouse and make the lamp turn on the right axis.">Montar o farol e fazer a lanterna girar no eixo certo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Aplicar as transformações na ordem correta." data-en="Apply transformations in the correct order.">Aplicar as transformações na ordem correta.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Forma" data-en="Act 1 · Shape">Ato 1 · Forma</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Carta náutica" data-en="Chart">Carta náutica</span></h3>
+            <p class="m-comp" data-pt="Coordenadas, unidades, georreferência simples, glTF, nível de detalhe e desempenho" data-en="Coordinates, units, simple georeferencing, glTF, level of detail and performance">Coordenadas, unidades, georreferência simples, glTF, nível de detalhe e desempenho</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Importar a bomba que veio cem vezes maior." data-en="Import the pump that came in a hundred times too big.">Importar a bomba que veio cem vezes maior.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Corrigir escala e orientação na origem e manter a cena leve." data-en="Fix scale and orientation at the source and keep the scene light.">Corrigir escala e orientação na origem e manter a cena leve.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 2 · Reflexo" data-en="Act 2 · Reflection">Ato 2 · Reflexo</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Espelho" data-en="Mirror">Espelho</span></h3>
+            <p class="m-comp" data-pt="Maquete, sombra digital e gêmeo digital; o ciclo entre objeto, dado, modelo e decisão" data-en="Mock-up, digital shadow and digital twin; the cycle between object, data, model and decision">Maquete, sombra digital e gêmeo digital; o ciclo entre objeto, dado, modelo e decisão</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Dizer quais cópias da ilha são gêmeos de fato." data-en="Say which copies of the island are really twins.">Dizer quais cópias da ilha são gêmeos de fato.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Classificar pela ligação com os dados, e não pela aparência." data-en="Classify by the link to the data, not by looks.">Classificar pela ligação com os dados, e não pela aparência.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Reflexo" data-en="Act 2 · Reflection">Ato 2 · Reflexo</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Pulso" data-en="Pulse">Pulso</span></h3>
+            <p class="m-comp" data-pt="Séries com horário, unidade, frequência, atraso, lacuna e sensor defeituoso" data-en="Series with time, unit, frequency, delay, gaps and faulty sensors">Séries com horário, unidade, frequência, atraso, lacuna e sensor defeituoso</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Ligar o reservatório às leituras." data-en="Connect the tank to the readings.">Ligar o reservatório às leituras.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Deixar visível na cópia o dado velho ou ausente." data-en="Make old or missing data visible in the copy.">Deixar visível na cópia o dado velho ou ausente.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Reflexo" data-en="Act 2 · Reflection">Ato 2 · Reflexo</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Desvio" data-en="Drift">Desvio</span></h3>
+            <p class="m-comp" data-pt="Previsto e medido, erro, calibração, limiar e alarme falso" data-en="Predicted and measured, error, calibration, thresholds and false alarms">Previsto e medido, erro, calibração, limiar e alarme falso</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Encontrar para onde vai a água que falta." data-en="Find where the missing water goes.">Encontrar para onde vai a água que falta.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Medir a diferença e separar as hipóteses." data-en="Measure the difference and separate the hypotheses.">Medir a diferença e separar as hipóteses.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 2 · Reflexo" data-en="Act 2 · Reflection">Ato 2 · Reflexo</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="E se?" data-en="What If">E se?</span></h3>
+            <p class="m-comp" data-pt="Cenários, simulação, sensibilidade, incerteza e limite do modelo" data-en="Scenarios, simulation, sensitivity, uncertainty and the limits of the model">Cenários, simulação, sensibilidade, incerteza e limite do modelo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Testar o verão sem gastar uma gota." data-en="Test the summer without spending a drop.">Testar o verão sem gastar uma gota.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Dar o resultado em faixa, com as premissas à vista." data-en="Give the result as a range, with the assumptions in view.">Dar o resultado em faixa, com as premissas à vista.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Camada" data-en="Act 3 · Layer">Ato 3 · Camada</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Camada" data-en="Overlay">Camada</span></h3>
+            <p class="m-comp" data-pt="Realidade aumentada com WebXR: planos, âncoras, oclusão, iluminação e legibilidade" data-en="Augmented reality with WebXR: planes, anchors, occlusion, lighting and legibility">Realidade aumentada com WebXR: planos, âncoras, oclusão, iluminação e legibilidade</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Mostrar a Mero onde está a válvula." data-en="Show Mero where the valve is.">Mostrar a Mero onde está a válvula.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Manter a camada estável e sem cobrir o perigo." data-en="Keep the layer steady without covering the hazard.">Manter a camada estável e sem cobrir o perigo.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Camada" data-en="Act 3 · Layer">Ato 3 · Camada</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Alcance" data-en="Reach">Alcance</span></h3>
+            <p class="m-comp" data-pt="Interação no espaço: olhar, apontar, mãos, distância, tamanho e texto" data-en="Interaction in space: gaze, pointing, hands, distance, size and text">Interação no espaço: olhar, apontar, mãos, distância, tamanho e texto</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Refazer um menu que cansa o braço." data-en="Redo a menu that tires the arm.">Refazer um menu que cansa o braço.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Permitir a mesma tarefa por mais de um jeito de entrada." data-en="Allow the same task through more than one kind of input.">Permitir a mesma tarefa por mais de um jeito de entrada.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 4 · Mergulho" data-en="Act 4 · Dive">Ato 4 · Mergulho</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Mergulho" data-en="Dive">Mergulho</span></h3>
+            <p class="m-comp" data-pt="Realidade virtual: presença, locomoção, quadros por segundo, desconforto e limites do espaço" data-en="Virtual reality: presence, locomotion, frames per second, discomfort and the limits of the room">Realidade virtual: presença, locomoção, quadros por segundo, desconforto e limites do espaço</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Levar um visitante ao fundo da baía sem enjoo." data-en="Take a visitor to the bottom of the bay without motion sickness.">Levar um visitante ao fundo da baía sem enjoo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Garantir movimento confortável e saída sempre à mão." data-en="Provide comfortable movement and an exit always at hand.">Garantir movimento confortável e saída sempre à mão.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 4 · Mergulho" data-en="Act 4 · Dive">Ato 4 · Mergulho</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Vigias" data-en="Watchers">Vigias</span></h3>
+            <p class="m-comp" data-pt="Dados do ambiente, imagem de terceiros, segurança do gêmeo, acesso remoto e inclusão" data-en="Environment data, images of other people, twin security, remote access and inclusion">Dados do ambiente, imagem de terceiros, segurança do gêmeo, acesso remoto e inclusão</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Decidir o que a estação pode gravar no museu." data-en="Decide what the station may record in the museum.">Decidir o que a estação pode gravar no museu.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Coletar o mínimo e oferecer um caminho igual sem imersão." data-en="Collect the minimum and offer an equal path without immersion.">Coletar o mínimo e oferecer um caminho igual sem imersão.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Mergulho" data-en="Act 4 · Dive">Ato 4 · Mergulho</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Gêmea da ilha" data-en="Island Twin">Gêmea da ilha</span></h3>
+            <p class="m-comp" data-pt="Projeto final: um gêmeo digital com camada de uso" data-en="Final project: a digital twin with a layer people use">Projeto final: um gêmeo digital com camada de uso</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Entregar a cópia de um lugar e uma decisão apoiada nela." data-en="Deliver the copy of a place and a decision based on it.">Entregar a cópia de um lugar e uma decisão apoiada nela.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Apresentar diferença medida, incerteza e acesso sem óculos." data-en="Present the measured difference, the uncertainty and access without a headset.">Apresentar diferença medida, incerteza e acesso sem óculos.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Perguntar" data-en="Ask">Perguntar</b><span data-pt="O que a cópia precisa responder." data-en="What the copy needs to answer.">O que a cópia precisa responder.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Montar" data-en="Build">Montar</b><span data-pt="Uma parte pequena da cena ou da ligação." data-en="One small part of the scene or the data link.">Uma parte pequena da cena ou da ligação.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="O que o sensor deveria mostrar." data-en="What the sensor should show.">O que o sensor deveria mostrar.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Comparar" data-en="Compare">Comparar</b><span data-pt="Medir a diferença e procurar a causa." data-en="Measure the difference and look for the cause.">Medir a diferença e procurar a causa.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Decidir" data-en="Decide">Decidir</b><span data-pt="E avisar com o grau de certeza que você tem." data-en="And report it with the certainty you have.">E avisar com o grau de certeza que você tem.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="O reservatório que discordava da cópia" data-en="The tank that disagreed with its copy">O reservatório que discordava da cópia</h3>
+          <p class="pg-convite" data-pt="A cópia diz uma coisa, e o sensor, outra. Meça a diferença e escolha o teste certo." data-en="The copy says one thing and the sensor says another. Measure the difference and choose the right test.">A cópia diz uma coisa, e o sensor, outra. Meça a diferença e escolha o teste certo.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="600" height="330" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Isso! Olhe o reservatório." data-certo-en="Yes! Look at the tank." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: agora o aviso diz só o que se sabe." data-acabou-en="Done: now the report says only what is known."><p data-fala><span data-pt="Isto está no mundo ou na cópia?" data-en="Is this in the world or in the copy?">Isto está no mundo ou na cópia?</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Casa de bombas do Mero" data-en="Mero’s pump house">Casa de bombas do Mero</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="Previsão da cópia" data-en="The copy’s prediction" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >Previsão da cópia</text><text x="82" y="70" data-pt="Antes" data-en="Before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Antes</text><image href="img/arte/tanque-0.webp" x="8" y="76" width="148" height="172"/><path d="M164 214h40m-9 -9l10 9l-10 9" fill="none" stroke="#14252c" stroke-width="3.4"/><text x="278" y="70" data-pt="50 minutos depois" data-en="50 minutes later" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >50 minutos depois</text><image href="img/arte/tanque-0.webp" x="204" y="76" width="148" height="172"/><text x="278" y="170" data-pt="?" data-en="?" text-anchor="middle" font-family="inherit" font-weight="700" font-size="52" fill="#b3261e" >?</text><text x="20" y="272" data-pt="Entram 300 litros (0,30 m³)." data-en="300 liters go in (0.30 m³)." text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Entram 300 litros (0,30 m³).</text><text x="20" y="291" data-pt="Base: 2 m²." data-en="Base: 2 m²." text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Base: 2 m².</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="Previsão da cópia" data-en="The copy’s prediction" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >Previsão da cópia</text><text x="82" y="70" data-pt="Antes" data-en="Before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Antes</text><image href="img/arte/tanque-0.webp" x="8" y="76" width="148" height="172"/><path d="M164 214h40m-9 -9l10 9l-10 9" fill="none" stroke="#14252c" stroke-width="3.4"/><text x="278" y="70" data-pt="50 minutos depois" data-en="50 minutes later" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >50 minutos depois</text><image href="img/arte/tanque-15.webp" x="204" y="76" width="148" height="172"/><text x="278" y="268" data-pt="+15 cm" data-en="+15 cm" text-anchor="middle" font-family="inherit" font-weight="700" font-size="19" fill="#0c5f6b" >+15 cm</text><text x="20" y="291" data-pt="0,30 ÷ 2 = 0,15 m" data-en="0.30 ÷ 2 = 0.15 m" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >0,30 ÷ 2 = 0,15 m</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="A bomba mandou 6 litros por minuto durante 50 minutos: 300 litros, ou 0,30 m³. A base do reservatório tem 2 m²." data-en="The pump sent 6 liters per minute for 50 minutes: 300 liters, or 0.30 m³. The base of the tank is 2 m².">A bomba mandou 6 litros por minuto durante 50 minutos: 300 litros, ou 0,30 m³. A base do reservatório tem 2 m².</p><p class="pg-depois" data-pt="0,30 m³ ÷ 2 m² = 0,15 m. A cópia prevê que a água suba 15 centímetros." data-en="0.30 m³ ÷ 2 m² = 0.15 m. The copy predicts the water will rise 15 centimeters.">0,30 m³ ÷ 2 m² = 0,15 m. A cópia prevê que a água suba 15 centímetros.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="Quanto o nível da água deveria subir?" data-en="How much should the water level rise?">Quanto o nível da água deveria subir?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Confira a vírgula: 0,30 ÷ 2 dá 0,15 metro." data-diz-en="Check the decimal point: 0.30 ÷ 2 is 0.15 meters."><span data-pt="1,5 cm" data-en="1.5 cm">1,5 cm</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Confira a vírgula: 0,30 ÷ 2 dá 0,15 metro." data-en="Check the decimal point: 0.30 ÷ 2 is 0.15 meters.">Confira a vírgula: 0,30 ÷ 2 dá 0,15 metro.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso: volume dividido pela área da base." data-diz-en="That’s it: volume divided by the area of the base."><span data-pt="15 cm" data-en="15 cm">15 cm</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso: volume dividido pela área da base." data-en="That’s it: volume divided by the area of the base.">Isso: volume dividido pela área da base.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Seria assim com 1 m² de base. Esta tem o dobro, e a água se espalha." data-diz-en="That would be true for a 1 m² base. This one is twice as big, so the water spreads out."><span data-pt="30 cm" data-en="30 cm">30 cm</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Seria assim com 1 m² de base. Esta tem o dobro, e a água se espalha." data-en="That would be true for a 1 m² base. This one is twice as big, so the water spreads out.">Seria assim com 1 m² de base. Esta tem o dobro, e a água se espalha.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Casa de bombas do Mero" data-en="Mero’s pump house">Casa de bombas do Mero</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="A cópia e o sensor" data-en="The copy and the sensor" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >A cópia e o sensor</text><text x="82" y="70" data-pt="Cópia" data-en="Copy" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Cópia</text><image href="img/arte/tanque-15.webp" x="8" y="76" width="148" height="172"/><text x="82" y="268" data-pt="+15 cm" data-en="+15 cm" text-anchor="middle" font-family="inherit" font-weight="700" font-size="19" fill="#0c5f6b" >+15 cm</text><text x="278" y="70" data-pt="Sensor" data-en="Sensor" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Sensor</text><image href="img/arte/tanque-11v.webp" x="204" y="76" width="148" height="172"/><text x="278" y="268" data-pt="+11 cm" data-en="+11 cm" text-anchor="middle" font-family="inherit" font-weight="700" font-size="19" fill="#b3261e" >+11 cm</text><path d="M146 109H214M146 137H214" stroke="#14252c" stroke-width="2.4" stroke-dasharray="5 5"/><text x="180" y="127" data-pt="4 cm" data-en="4 cm" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >4 cm</text><text x="20" y="291" data-pt="15 cm = 300 litros · 11 cm = 220 litros" data-en="15 cm = 300 liters · 11 cm = 220 liters" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#14252c" >15 cm = 300 litros · 11 cm = 220 litros</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="Faltam 80 litros. Por quê?" data-en="80 liters are missing. Why?" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >Faltam 80 litros. Por quê?</text><rect x="20" y="54" width="320" height="36" rx="3" fill="#fff" stroke="#0c5f6b" stroke-width="2"/><text x="36" y="78" data-pt="Vazamento" data-en="Leak" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Vazamento</text><text x="326" y="78" data-pt="?" data-en="?" text-anchor="end" font-family="inherit" font-weight="700" font-size="20" fill="#b3261e" >?</text><rect x="20" y="99" width="320" height="36" rx="3" fill="#fff" stroke="#0c5f6b" stroke-width="2"/><text x="36" y="123" data-pt="Bomba fraca" data-en="Weak pump" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Bomba fraca</text><text x="326" y="123" data-pt="?" data-en="?" text-anchor="end" font-family="inherit" font-weight="700" font-size="20" fill="#b3261e" >?</text><rect x="20" y="144" width="320" height="36" rx="3" fill="#fff" stroke="#0c5f6b" stroke-width="2"/><text x="36" y="168" data-pt="Sensor desregulado" data-en="Badly calibrated sensor" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Sensor desregulado</text><text x="326" y="168" data-pt="?" data-en="?" text-anchor="end" font-family="inherit" font-weight="700" font-size="20" fill="#b3261e" >?</text><rect x="20" y="189" width="320" height="36" rx="3" fill="#fff" stroke="#0c5f6b" stroke-width="2"/><text x="36" y="213" data-pt="Consumo não anotado" data-en="Unrecorded use" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Consumo não anotado</text><text x="326" y="213" data-pt="?" data-en="?" text-anchor="end" font-family="inherit" font-weight="700" font-size="20" fill="#b3261e" >?</text><rect x="20" y="234" width="320" height="36" rx="3" fill="#fff" stroke="#0c5f6b" stroke-width="2"/><text x="36" y="258" data-pt="Horários diferentes" data-en="Different times" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Horários diferentes</text><text x="326" y="258" data-pt="?" data-en="?" text-anchor="end" font-family="inherit" font-weight="700" font-size="20" fill="#b3261e" >?</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O sensor diz que a água subiu só 11 cm. Em 2 m² de base, isso é 0,22 m³, ou 220 litros." data-en="The sensor says the water rose only 11 cm. Over a 2 m² base, that is 0.22 m³, or 220 liters.">O sensor diz que a água subiu só 11 cm. Em 2 m² de base, isso é 0,22 m³, ou 220 litros.</p><p class="pg-depois" data-pt="Faltam 80 litros. Pode ser vazamento, bomba fraca, sensor desregulado, consumo não anotado ou leituras de horários diferentes." data-en="80 liters are missing. It could be a leak, a weak pump, a badly calibrated sensor, unrecorded use or readings taken at different times.">Faltam 80 litros. Pode ser vazamento, bomba fraca, sensor desregulado, consumo não anotado ou leituras de horários diferentes.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="O que já dá para afirmar?" data-en="What can you already say for sure?">O que já dá para afirmar?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="É uma possibilidade entre várias. O que mais explicaria 80 litros a menos?" data-diz-en="It is one possibility among several. What else would explain 80 missing liters?"><span data-pt="Há um vazamento no reservatório" data-en="There is a leak in the tank">Há um vazamento no reservatório</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="É uma possibilidade entre várias. O que mais explicaria 80 litros a menos?" data-en="It is one possibility among several. What else would explain 80 missing liters?">É uma possibilidade entre várias. O que mais explicaria 80 litros a menos?</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Pode ser, mas nada aqui prova isso. Um número estranho não condena o sensor." data-diz-en="It may be, but nothing here proves it. One odd number doesn’t condemn the sensor."><span data-pt="O sensor está com defeito" data-en="The sensor is faulty">O sensor está com defeito</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Pode ser, mas nada aqui prova isso. Um número estranho não condena o sensor." data-en="It may be, but nothing here proves it. One odd number doesn’t condemn the sensor.">Pode ser, mas nada aqui prova isso. Um número estranho não condena o sensor.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. A diferença está medida; a causa ainda não." data-diz-en="That’s it. The difference is measured; the cause is not, yet."><span data-pt="Cópia e sensor diferem em 80 litros" data-en="The copy and the sensor differ by 80 liters">Cópia e sensor diferem em 80 litros</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. A diferença está medida; a causa ainda não." data-en="That’s it. The difference is measured; the cause is not, yet.">Isso. A diferença está medida; a causa ainda não.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Casa de bombas do Mero" data-en="Mero’s pump house">Casa de bombas do Mero</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="Cada teste responde a uma pergunta" data-en="Each test answers one question" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >Cada teste responde a uma pergunta</text><text x="82" y="70" data-pt="Agora" data-en="Now" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Agora</text><image href="img/arte/tanque-11v.webp" x="8" y="76" width="148" height="172"/><text x="166" y="96" data-pt="Sai água sem a bomba?" data-en="Water out, pump off?" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Sai água sem a bomba?</text><text x="166" y="117" data-pt="Vazamento ou consumo" data-en="Leak or use" text-anchor="start" font-family="inherit" font-weight="400" font-size="15" fill="#14252c" >Vazamento ou consumo</text><text x="166" y="152" data-pt="A régua confirma?" data-en="Does a ruler agree?" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >A régua confirma?</text><text x="166" y="173" data-pt="Sensor" data-en="Sensor" text-anchor="start" font-family="inherit" font-weight="400" font-size="15" fill="#14252c" >Sensor</text><text x="166" y="208" data-pt="Os relógios combinam?" data-en="Do the clocks match?" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#14252c" >Os relógios combinam?</text><text x="166" y="229" data-pt="Horários" data-en="Times" text-anchor="start" font-family="inherit" font-weight="400" font-size="15" fill="#14252c" >Horários</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fdf8ea"/><text x="20" y="34" data-pt="Bomba desligada por 50 minutos" data-en="Pump off for 50 minutes" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#14252c" >Bomba desligada por 50 minutos</text><text x="82" y="70" data-pt="Antes" data-en="Before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Antes</text><image href="img/arte/tanque-11v.webp" x="8" y="76" width="148" height="172"/><text x="82" y="268" data-pt="nível inicial" data-en="starting level" text-anchor="middle" font-family="inherit" font-weight="700" font-size="19" fill="#b3261e" >nível inicial</text><text x="278" y="70" data-pt="Depois" data-en="After" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Depois</text><image href="img/arte/tanque-7v.webp" x="204" y="76" width="148" height="172"/><path d="M216 137H340" stroke="#14252c" stroke-width="2.4" stroke-dasharray="5 5"/><text x="278" y="268" data-pt="4 cm a menos" data-en="4 cm lower" text-anchor="middle" font-family="inherit" font-weight="700" font-size="19" fill="#b3261e" >4 cm a menos</text><text x="20" y="291" data-pt="Saíram 80 litros sem a bomba." data-en="80 liters went out without the pump." text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#14252c" >Saíram 80 litros sem a bomba.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Mero quer saber o que fazer. Você pode testar na estação antes de mandar o aviso." data-en="Mero wants to know what to do. You can run a test at the station before sending the report.">Mero quer saber o que fazer. Você pode testar na estação antes de mandar o aviso.</p><p class="pg-depois" data-pt="Com a bomba desligada, o nível caiu 4 cm: 80 litros saíram mesmo sem ela. A hipótese da bomba fraca perde força. Falta conferir o sensor com uma régua." data-en="With the pump off, the level dropped 4 cm: 80 liters went out even without it. The weak pump hypothesis loses strength. The sensor still needs checking with a ruler.">Com a bomba desligada, o nível caiu 4 cm: 80 litros saíram mesmo sem ela. A hipótese da bomba fraca perde força. Falta conferir o sensor com uma régua.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Qual é o próximo passo que mais ajuda?" data-en="Which next step helps the most?">Qual é o próximo passo que mais ajuda?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Se o nível cair, sai água mesmo sem a bomba." data-diz-en="That’s it. If the level drops, water is going out even without the pump."><span data-pt="Desligar a bomba e observar 50 minutos" data-en="Turn the pump off and watch for 50 minutes">Desligar a bomba e observar 50 minutos</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Se o nível cair, sai água mesmo sem a bomba." data-en="That’s it. If the level drops, water is going out even without the pump.">Isso. Se o nível cair, sai água mesmo sem a bomba.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Os números combinariam, e a água continuaria sumindo sem ninguém notar." data-diz-en="The numbers would match, and the water would keep vanishing unnoticed."><span data-pt="Mudar a cópia para prever 11 cm" data-en="Change the copy to predict 11 cm">Mudar a cópia para prever 11 cm</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Os números combinariam, e a água continuaria sumindo sem ninguém notar." data-en="The numbers would match, and the water would keep vanishing unnoticed.">Os números combinariam, e a água continuaria sumindo sem ninguém notar.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="O aviso diria mais do que os dados mostram. Teste antes." data-diz-en="The report would say more than the data shows. Test first."><span data-pt="Avisar que o reservatório está furado" data-en="Report that the tank has a hole">Avisar que o reservatório está furado</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="O aviso diria mais do que os dados mostram. Teste antes." data-en="The report would say more than the data shows. Test first.">O aviso diria mais do que os dados mostram. Teste antes.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-mero.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Diferença investigada" data-en="Difference investigated">Diferença investigada</h4>
+            <p data-pt="Você previu, mediu e testou antes de concluir. No jogo, você ainda escreve o aviso para Mero, com o que se sabe e o que falta saber." data-en="You predicted, measured and tested before concluding. In the game, you also write the report for Mero, with what is known and what is still missing.">Você previu, mediu e testou antes de concluir. No jogo, você ainda escreve o aviso para Mero, com o que se sabe e o que falta saber.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="O reservatório tem 2 m² de base. Uma bomba envia 6 litros por minuto durante 50 minutos. A cópia prevê uma subida; o sensor mostra outra." data-en="The tank has a base of 2 m². A pump sends in 6 liters per minute for 50 minutes. The copy predicts one rise; the sensor shows another.">O reservatório tem 2 m² de base. Uma bomba envia 6 litros por minuto durante 50 minutos. A cópia prevê uma subida; o sensor mostra outra.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você refaz a previsão, calcula quanta água falta, resiste à conclusão pronta e escolhe o teste que separa as hipóteses." data-en="You redo the prediction, work out how much water is missing, resist the ready-made conclusion and choose the test that separates the hypotheses.">Você refaz a previsão, calcula quanta água falta, resiste à conclusão pronta e escolhe o teste que separa as hipóteses.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="A diferença foi medida, pelo menos duas hipóteses foram testadas e o aviso não afirma mais do que os dados mostram." data-en="The difference was measured, at least two hypotheses were tested and the report claims no more than the data shows.">A diferença foi medida, pelo menos duas hipóteses foram testadas e o aviso não afirma mais do que os dados mostram.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="E se, em outra bomba, a diferença aparecer e sumir todo dia no mesmo horário? A água não falta: o relógio do sensor está uma hora atrasado. Ajustar o modelo esconderia o erro." data-en="What if, on another pump, the difference shows up and disappears every day at the same time? No water is missing: the sensor’s clock is one hour slow. Adjusting the model would hide the error.">E se, em outra bomba, a diferença aparecer e sumir todo dia no mesmo horário? A água não falta: o relógio do sensor está uma hora atrasado. Ajustar o modelo esconderia o erro.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem trabalha na Estação Espelho" data-en="Who works at the Mirror Station">Quem trabalha na Estação Espelho</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#a8221a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-dolphin.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Dolphin</h3><p class="p-papel" data-pt="Guia · golfinho⁠-⁠rotador" data-en="Guide · spinner dolphin">Guia · golfinho⁠-⁠rotador</p><p class="p-desc" data-pt="Vive entre a água e o ar e gira ao saltar. Sempre pergunta: isto está no mundo ou na cópia?" data-en="Lives between water and air and spins when leaping. Always asks: is this in the world or in the copy?">Vive entre a água e o ar e gira ao saltar. Sempre pergunta: isto está no mundo ou na cópia?</p>
+        </li><li class="revela" style="--c:#a8221a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-fragata.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Capitã Fragata</h3><p class="p-papel" data-pt="Vista do alto · fragata" data-en="View from above · frigatebird">Vista do alto · fragata</p><p class="p-desc" data-pt="Enxerga a ilha inteira lá de cima. Pede o panorama e desconfia de painel bonito." data-en="Sees the whole island from up there. She asks for the big picture and distrusts a pretty dashboard.">Enxerga a ilha inteira lá de cima. Pede o panorama e desconfia de painel bonito.</p>
+        </li><li class="revela" style="--c:#a8221a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-mero.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Mero</h3><p class="p-papel" data-pt="Cuida das bombas · mero" data-en="Keeps the pumps · goliath grouper">Cuida das bombas · mero</p><p class="p-desc" data-pt="É enorme, calmo e conhece o barulho de cada bomba. Às vezes sabe mais que o modelo." data-en="Huge, calm and familiar with the sound of every pump. Sometimes he knows more than the model.">É enorme, calmo e conhece o barulho de cada bomba. Às vezes sabe mais que o modelo.</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="O duplo da ilha" data-en="The island’s double">O duplo da ilha</span></h2>
+        <p data-pt="Você escolhe um lugar pequeno, como um reservatório, uma estufa ou uma sala, e cria a cena 3D, a ligação com uma série de dados, a comparação, um cenário e uma camada de realidade aumentada ou virtual para uma pessoa específica. O projeto tem uma versão plana equivalente e uma nota sobre o que a cópia não sabe. Sai como página simples, com a cena em formato aberto." data-en="You pick a small place, such as a tank, a greenhouse or a room, and create the 3D scene, the link to a data series, the comparison, one scenario and an augmented or virtual reality layer for a specific person. The project has an equivalent flat version and a note on what the copy doesn’t know. It is exported as a simple page, with the scene in an open format.">Você escolhe um lugar pequeno, como um reservatório, uma estufa ou uma sala, e cria a cena 3D, a ligação com uma série de dados, a comparação, um cenário e uma camada de realidade aumentada ou virtual para uma pessoa específica. O projeto tem uma versão plana equivalente e uma nota sobre o que a cópia não sabe. Sai como página simples, com a cena em formato aberto.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:25"><b data-pt="Cena 3D" data-en="3D scene">Cena 3D</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="Coordenadas certas e desempenho leve." data-en="Correct coordinates and lightweight performance.">Coordenadas certas e desempenho leve.</span></li><li class="revela" style="--peso:35"><b data-pt="Dados" data-en="Data">Dados</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">35%</span><span class="r-ev" data-pt="Ligação, comparação e incerteza." data-en="Link, comparison and uncertainty.">Ligação, comparação e incerteza.</span></li><li class="revela" style="--peso:25"><b data-pt="Uso" data-en="Use">Uso</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="Útil, confortável e possível sem óculos." data-en="Useful, comfortable and possible without a headset.">Útil, confortável e possível sem óculos.</span></li><li class="revela" style="--peso:15"><b data-pt="Limites" data-en="Limits">Limites</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Privacidade e o que a cópia não sabe." data-en="Privacy and what the copy doesn’t know.">Privacidade e o que a cópia não sabe.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre." data-en="Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate.">Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 6, da primeira cena 3D à comparação entre a cópia e os sensores." data-en="The first slice brings worlds 1 to 6, from the first 3D scene to comparing the copy with the sensors.">O primeiro recorte traz os mundos 1 a 6, da primeira cena 3D à comparação entre a cópia e os sensores.</p>
+        <ul class="chips"><li><span data-pt="Duas tintas" data-en="Two Inks">Duas tintas</span></li><li><span data-pt="Formas" data-en="Shapes">Formas</span></li><li><span data-pt="Carta náutica" data-en="Chart">Carta náutica</span></li><li><span data-pt="Espelho" data-en="Mirror">Espelho</span></li><li><span data-pt="Pulso" data-en="Pulse">Pulso</span></li><li><span data-pt="Desvio" data-en="Drift">Desvio</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="A informação está na diferença" data-en="The information is in the difference">A informação está na diferença</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="Ninguém precisa de óculos" data-en="No headset needed">Ninguém precisa de óculos</b><span data-pt="Um aparelho simulado faz tudo na tela. Com aparelho compatível, abrir em RA ou RV é opcional." data-en="A simulated device does everything on screen. With a compatible device, opening in AR or VR is optional.">Um aparelho simulado faz tudo na tela. Com aparelho compatível, abrir em RA ou RV é opcional.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="Plano é o padrão" data-en="Flat is the default">Plano é o padrão</b><span data-pt="O efeito 3D de duas cores começa desligado, e toda cena tem versão plana equivalente." data-en="The two-color 3D effect starts switched off, and every scene has an equivalent flat version.">O efeito 3D de duas cores começa desligado, e toda cena tem versão plana equivalente.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="A câmera só anda se você mandar" data-en="The camera moves only when you say so">A câmera só anda se você mandar</b><span data-pt="Movimento sem comando causa enjoo. Aqui ele não existe." data-en="Movement you didn’t ask for causes motion sickness. There is none here.">Movimento sem comando causa enjoo. Aqui ele não existe.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Simulação tem etiqueta" data-en="Simulations are labeled">Simulação tem etiqueta</b><span data-pt="Os dados da ilha são simulados, e o jogo avisa isso sempre." data-en="The island’s data is simulated, and the game always says so.">Os dados da ilha são simulados, e o jogo avisa isso sempre.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Silk.web já está no ar e é gratuito: aprenda HTML, CSS e JavaScript, a base deste curso." data-en="Silk.web is already live and free: learn HTML, CSS and JavaScript, the foundation of this course.">O Silk.web já está no ar e é gratuito: aprenda HTML, CSS e JavaScript, a base deste curso.</p></div>
+        <a class="btn primario" href="/silk-web/"><span data-pt="Jogar o Silk.web" data-en="Play Silk.web">Jogar o Silk.web</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V54 C120 54 120 34 240 34 S360 54 480 54 600 34 720 34 840 54 960 54 1080 34 1200 34 1320 54 1440 54 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="600" height="330" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Dolphin<b>.xr</b></span></a></p>
+    <p data-pt="Dolphin.xr é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Dolphin.xr is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Dolphin.xr é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="Projeto independente, sem ligação com o emulador nem com o gerenciador de arquivos de mesmo nome. Golfinhos-rotadores vivem em Fernando de Noronha: observe de longe e nunca os persiga de barco." data-en="An independent project, unrelated to the emulator or the file manager of the same name. Spinner dolphins live around Fernando de Noronha: watch from a distance and never chase them by boat.">Projeto independente, sem ligação com o emulador nem com o gerenciador de arquivos de mesmo nome. Golfinhos-rotadores vivem em Fernando de Noronha: observe de longe e nunca os persiga de barco.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>
